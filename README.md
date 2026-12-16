@@ -49,6 +49,12 @@ Eğer sisteminizde `base-devel` kuruluysa, yerel bir paket oluşturup kurabilirs
 
 ---
 
+⚠️ Wayland Kullanıcıları İçin Önemli Not
+
+CachyOS, Fedora gibi Wayland kullanan sistemlerde, uygulama menüsünden başlatıldığında güvenlik politikaları gereği widget sürüklenemeyebilir. Bu bir hata değil, Wayland'in root uygulamalarına getirdiği bir kısıtlamadır.
+Çözüm çok basittir: Programı taşımak için uygulama menüsü yerine terminalden cachyflow komutuyla başlatın. Bu şekilde tüm özellikler (sürükleme dahil) mükemmel çalışır.
+
+
 ## 🛠️ Bağımlılıklar
 
 Bu yazılımın düzgün çalışması için sisteminizde şu paketlerin kurulu olması gerekir:
